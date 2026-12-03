@@ -3,7 +3,7 @@ I'm currently a Data Science major (specialization in Machine Learning & AI) at 
 
 I work on ML research and backend engineering: fast ML surrogates for fusion plasma simulations at General Atomics, DNA language models and microbiome classifiers at UC San Diego Health, and autonomy software for a Mars rover. Before that, I built backend and AI systems at Adobe, a YC startup, and several healthcare and AI teams.
 
-My personal website is available here: https://sweekrit-b.github.io/personal-website/
+🌐 **Personal website:** [sweekrit-b.github.io/personal-website](https://sweekrit-b.github.io/personal-website/)
 
 My current roles:  
 ⚛️ Data Science & Machine Learning Researcher @ General Atomics (in collaboration with UCSD HDSI)  
@@ -50,17 +50,17 @@ Long-term projects:
 ➕ [Machine Learning From Scratch in C++](https://github.com/Sweekrit-B/cpp-ml-scratch)  
 🪰 [Fruit Fly Connectome RNN](https://github.com/Sweekrit-B/fruit-fly-connectome-RNN)  
 🐀 [Hantavirus Mortality Modeling and Prediction](https://github.com/Sweekrit-B/dsc-148-hantavirus-preds)  
-⛈️ Climate Projections and Storm Futures  
+⛈️ [Climate Projections and Storm Futures](https://github.com/nkerudi/Final-Project-DSC106-) ([demo](https://nkerudi.github.io/Final-Project-DSC106-/storm_futures/))  
 🪫 [Climate Driven Power Outage Prediction](https://github.com/Sweekrit-B/powerOutageML)  
 
 Quick projects:  
 🖼️ [Media Tools](https://github.com/Sweekrit-B/media-tools): local AI image upscaling, image conversion and PDF tools for Linux  
 📐 [Scientific Schematics](https://github.com/Sweekrit-B/scientific-schematics): publication-quality ML and system diagrams in TikZ  
 🧠 LLM Fine-Tuning Efficiency (TinyStories-33M under a fixed compute budget)  
-📄 Machine Learning Paper Recommender  
+📄 [Machine Learning Paper Recommender](https://github.com/Sweekrit-B/lumaa-spring-2025-ai-ml-sweekritb) ([demo](https://paper-recommender-ml.streamlit.app/))  
 ✈️ [Airline Customer Satisfaction Predictor](https://github.com/Sweekrit-B/Airline-Predictions) @ Triton Consulting Group  
-🩺 Medical Aid & Pill Tracking Agentic AI Web App @ CalHacks AI 2025  
-💵 Hierarchical Club Finance Tracking App @ LA Hacks 2025  
+🩺 [Aletheia: Medical Aid & Pill Tracking Agentic AI Web App](https://github.com/siddharthsiva/aletheia) @ CalHacks AI 2025 ([video](https://www.youtube.com/watch?v=aNmi3gI5nAk))  
+💵 [TallyUp: Hierarchical Club Finance Tracking App](https://github.com/zachthefischer/TallyUp) @ LA Hacks 2025 ([video](https://www.youtube.com/watch?v=BPfS8f4Acwg))  
 
 ## 💻 Tools:
 
