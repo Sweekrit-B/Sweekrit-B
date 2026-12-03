@@ -42,8 +42,17 @@ My current roles:
 
 </details>
 
-Recent publications & presentations:  
+<details>
+<summary>Publications & presentations</summary>
+
 🎤 Gut Microbiome Taxa and Community Metabolic Flux for Classifying Significant Fibrosis in Biopsy-Proven NAFLD @ SCCUR 2026  
+📄 [Key Molecular Descriptors Distinguishing Between Synthetic and Natural Products](https://chemrxiv.org/engage/chemrxiv/article-details/650d1dfb60c37f4f763ac863) @ ChemRxiv (preprint, 2023)  
+📄 [Relating socioeconomic position (SEP) and vaccination with Covid-19 rates in select populations](https://emerginginvestigators.org/articles/22-144) @ Journal of Emerging Investigators (2023)  
+🎤 Key Molecular Descriptors Distinguishing Between Synthetic and Natural Products (oral presentation) @ SCCUR 2023  
+🪧 Determining Trends in Key Pharmacokinetic Properties of FDA-Approved Therapeutic Drugs (poster) @ SCCUR 2023  
+🪧 Novel Structural Classification of DNA Binding Enzymes in Homo sapiens through the Geometry of the DNA Strand (second-author poster) @ SCCUR 2023  
+
+</details>
 
 Long-term projects:  
 🦠 [Epidemiology Network Simulator (Epidemics.io)](https://github.com/Sweekrit-B/epidemicsio) @ Buildspace S5  
