@@ -76,6 +76,8 @@ Tools (free to use):
 &nbsp;&nbsp;&nbsp;&nbsp;Install: `claude plugin marketplace add sweekrit-b/scientific-schematics`  
 📝 [Resume Tailor](https://github.com/Sweekrit-B/resume-tailor): one-page LaTeX resumes and cover letters tailored to each posting, built only from your own experience list  
 &nbsp;&nbsp;&nbsp;&nbsp;Install: `claude plugin marketplace add sweekrit-b/resume-tailor`  
+🔬 [Scientific Writing](https://github.com/Sweekrit-B/scientific-writing): drafts, audits and revises research reports and proposals without changing your numbers or adding claims  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: `claude plugin marketplace add sweekrit-b/scientific-writing`  
 
 *Linux utilities*  
 🖼️ [Media Tools](https://github.com/Sweekrit-B/media-tools): local AI upscaling, image conversion, PDF, video and transcription tools, with a desktop app and right-click actions  
