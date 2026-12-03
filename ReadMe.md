@@ -63,15 +63,25 @@ Long-term projects:
 🪫 [Climate Driven Power Outage Prediction](https://github.com/Sweekrit-B/powerOutageML)  
 
 Quick projects:  
-🖼️ [Media Tools](https://github.com/Sweekrit-B/media-tools): local AI image upscaling, image conversion and PDF tools for Linux  
-📐 [Scientific Schematics](https://github.com/Sweekrit-B/scientific-schematics): publication-quality ML and system diagrams in TikZ  
 🧠 LLM Fine-Tuning Efficiency (TinyStories-33M under a fixed compute budget)  
 📄 [Machine Learning Paper Recommender](https://github.com/Sweekrit-B/lumaa-spring-2025-ai-ml-sweekritb) ([demo](https://paper-recommender-ml.streamlit.app/))  
 ✈️ [Airline Customer Satisfaction Predictor](https://github.com/Sweekrit-B/Airline-Predictions) @ Triton Consulting Group  
 🩺 [Aletheia: Medical Aid & Pill Tracking Agentic AI Web App](https://github.com/siddharthsiva/aletheia) @ CalHacks AI 2025 ([video](https://www.youtube.com/watch?v=aNmi3gI5nAk))  
 💵 [TallyUp: Hierarchical Club Finance Tracking App](https://github.com/zachthefischer/TallyUp) @ LA Hacks 2025 ([video](https://www.youtube.com/watch?v=BPfS8f4Acwg))  
 
-## 💻 Tools:
+Tools (free to use):  
+
+*Claude Code plugins*  
+📐 [Scientific Schematics](https://github.com/Sweekrit-B/scientific-schematics): publication-quality ML pipeline, architecture and flowchart diagrams in TikZ  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: `claude plugin marketplace add sweekrit-b/scientific-schematics`  
+📝 [Resume Tailor](https://github.com/Sweekrit-B/resume-tailor): one-page LaTeX resumes and cover letters tailored to each posting, built only from your own experience list  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: `claude plugin marketplace add sweekrit-b/resume-tailor`  
+
+*Linux utilities*  
+🖼️ [Media Tools](https://github.com/Sweekrit-B/media-tools): local AI upscaling, image conversion, PDF, video and transcription tools, with a desktop app and right-click actions  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: clone the repo and run `./install.sh`  
+
+## 💻 Tech stack:
 
 ### Languages
 
