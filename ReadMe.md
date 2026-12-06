@@ -79,9 +79,15 @@ Tools (free to use):
 🔬 [Scientific Writing](https://github.com/Sweekrit-B/scientific-writing): drafts, audits and revises research reports and proposals without changing your numbers or adding claims  
 &nbsp;&nbsp;&nbsp;&nbsp;Install: `claude plugin marketplace add sweekrit-b/scientific-writing`  
 
-*Linux utilities*  
+*Desktop apps & utilities*  
 🖼️ [Media Tools](https://github.com/Sweekrit-B/media-tools): local AI upscaling, image conversion, PDF, video and transcription tools, with a desktop app and right-click actions  
 &nbsp;&nbsp;&nbsp;&nbsp;Install: clone the repo and run `./install.sh`  
+🏝️ [Isle](https://github.com/Sweekrit-B/isle) (fork of [zickrian/isle](https://github.com/zickrian/isle)): notch-style island for GNOME and Windows 11 with music and synced lyrics, notifications, calendar, focus timer, tasks and an AI assistant  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: see the repo README  
+🎧 [Sony Device Center](https://github.com/Sweekrit-B/sony-device-center) (Linux fork of [marconvcm/sony-device-center](https://github.com/marconvcm/sony-device-center)): control Sony headphones (noise cancelling, ambient sound, EQ, battery) from Linux  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: build from source, see the repo README  
+💡 [LED Controller](https://github.com/Sweekrit-B/led-controller): Linux desktop app for a Daybetter LED strip, a MeRGBW sunset lamp and a YUNZII AL71 keyboard  
+&nbsp;&nbsp;&nbsp;&nbsp;Install: see the repo README  
 
 ## 💻 Tech stack:
 
